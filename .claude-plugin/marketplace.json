@@ -11,11 +11,6 @@
       "name": "baven-core",
       "source": "./plugins/baven-core",
       "description": "Core skills other bavenstrand plugins build on."
-    },
-    {
-      "name": "wow",
-      "source": { "source": "url", "url": "https://github.com/ErikBavenstrand/agentcraft.git" },
-      "description": "Read your World of Warcraft character from disk and build on the bundled Agentcraft addon."
     }
   ]
 }
